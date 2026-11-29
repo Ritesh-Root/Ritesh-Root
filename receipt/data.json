@@ -1,14 +1,14 @@
 {
   "active_days_last_year": 94,
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "busiest_day": {
     "contributions": 85,
     "date": "2026-06-19"
   },
-  "contributions_last_year": 654,
-  "days_on_github": 447,
+  "contributions_last_year": 656,
+  "days_on_github": 448,
   "last_shipped": {
-    "pushed_at": "2026-11-27T19:00:15Z",
+    "pushed_at": "2026-11-28T10:36:05Z",
     "repo": "darkflag"
   },
   "login": "Ritesh-Root",
@@ -19,11 +19,6 @@
     "share_of_repos_pct": 55
   },
   "weeks": [
-    {
-      "contributions": 0,
-      "start": "2025-11-23",
-      "top_public_repo": null
-    },
     {
       "contributions": 0,
       "start": "2025-11-30",
@@ -280,9 +275,14 @@
       "top_public_repo": "aegis-rs"
     },
     {
-      "contributions": 27,
+      "contributions": 29,
       "start": "2026-11-22",
       "top_public_repo": "stripsafe"
+    },
+    {
+      "contributions": 0,
+      "start": "2026-11-29",
+      "top_public_repo": null
     }
   ]
 }
