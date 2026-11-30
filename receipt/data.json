@@ -1,18 +1,18 @@
 {
-  "active_days_last_year": 94,
-  "as_of": "2026-11-29",
+  "active_days_last_year": 96,
+  "as_of": "2026-11-30",
   "busiest_day": {
     "contributions": 85,
     "date": "2026-06-19"
   },
-  "contributions_last_year": 656,
-  "days_on_github": 448,
+  "contributions_last_year": 668,
+  "days_on_github": 449,
   "last_shipped": {
-    "pushed_at": "2026-11-28T10:36:05Z",
-    "repo": "darkflag"
+    "pushed_at": "2026-11-30T06:51:13Z",
+    "repo": "signalbox"
   },
   "login": "Ritesh-Root",
-  "public_original_repos": 97,
+  "public_original_repos": 100,
   "source": "GitHub GraphQL API via .github/workflows/receipt.yml",
   "top_language": {
     "name": "TypeScript",
@@ -110,7 +110,7 @@
       "top_public_repo": null
     },
     {
-      "contributions": 57,
+      "contributions": 55,
       "start": "2026-04-05",
       "top_public_repo": "Arka-jain-hackathon--apk"
     },
@@ -280,9 +280,9 @@
       "top_public_repo": "stripsafe"
     },
     {
-      "contributions": 0,
+      "contributions": 14,
       "start": "2026-11-29",
-      "top_public_repo": null
+      "top_public_repo": "otari-fight-night"
     }
   ]
 }
