@@ -1,22 +1,22 @@
 {
-  "active_days_last_year": 97,
-  "as_of": "2026-12-04",
+  "active_days_last_year": 100,
+  "as_of": "2026-12-05",
   "busiest_day": {
     "contributions": 85,
     "date": "2026-06-19"
   },
-  "contributions_last_year": 671,
-  "days_on_github": 453,
+  "contributions_last_year": 731,
+  "days_on_github": 454,
   "last_shipped": {
-    "pushed_at": "2026-12-02T09:20:47Z",
-    "repo": "stripsafe"
+    "pushed_at": "2026-12-04T22:35:19Z",
+    "repo": "tells"
   },
   "login": "Ritesh-Root",
-  "public_original_repos": 100,
+  "public_original_repos": 101,
   "source": "GitHub GraphQL API via .github/workflows/receipt.yml",
   "top_language": {
     "name": "TypeScript",
-    "share_of_repos_pct": 55
+    "share_of_repos_pct": 54
   },
   "weeks": [
     {
@@ -280,9 +280,9 @@
       "top_public_repo": "stripsafe"
     },
     {
-      "contributions": 18,
+      "contributions": 78,
       "start": "2026-11-29",
-      "top_public_repo": "otari-fight-night"
+      "top_public_repo": "tells"
     }
   ]
 }
