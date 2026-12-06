@@ -1,12 +1,12 @@
 {
   "active_days_last_year": 100,
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "busiest_day": {
     "contributions": 85,
     "date": "2026-06-19"
   },
   "contributions_last_year": 731,
-  "days_on_github": 454,
+  "days_on_github": 455,
   "last_shipped": {
     "pushed_at": "2026-12-04T22:35:19Z",
     "repo": "tells"
@@ -19,11 +19,6 @@
     "share_of_repos_pct": 54
   },
   "weeks": [
-    {
-      "contributions": 0,
-      "start": "2025-11-30",
-      "top_public_repo": null
-    },
     {
       "contributions": 0,
       "start": "2025-12-07",
@@ -283,6 +278,11 @@
       "contributions": 78,
       "start": "2026-11-29",
       "top_public_repo": "tells"
+    },
+    {
+      "contributions": 0,
+      "start": "2026-12-06",
+      "top_public_repo": null
     }
   ]
 }
