@@ -1,22 +1,22 @@
 {
   "active_days_last_year": 100,
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "busiest_day": {
     "contributions": 85,
     "date": "2026-06-19"
   },
   "contributions_last_year": 731,
-  "days_on_github": 455,
+  "days_on_github": 456,
   "last_shipped": {
-    "pushed_at": "2026-12-04T22:35:19Z",
-    "repo": "tells"
+    "pushed_at": "2026-12-06T18:49:50Z",
+    "repo": "who-can-publish"
   },
   "login": "Ritesh-Root",
-  "public_original_repos": 101,
+  "public_original_repos": 102,
   "source": "GitHub GraphQL API via .github/workflows/receipt.yml",
   "top_language": {
     "name": "TypeScript",
-    "share_of_repos_pct": 54
+    "share_of_repos_pct": 55
   },
   "weeks": [
     {
@@ -110,7 +110,7 @@
       "top_public_repo": "Arka-jain-hackathon--apk"
     },
     {
-      "contributions": 3,
+      "contributions": 2,
       "start": "2026-04-12",
       "top_public_repo": null
     },
@@ -280,7 +280,7 @@
       "top_public_repo": "tells"
     },
     {
-      "contributions": 0,
+      "contributions": 1,
       "start": "2026-12-06",
       "top_public_repo": null
     }
