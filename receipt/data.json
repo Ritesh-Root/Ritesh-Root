@@ -1,22 +1,22 @@
 {
-  "active_days_last_year": 102,
-  "as_of": "2026-12-16",
+  "active_days_last_year": 104,
+  "as_of": "2026-12-17",
   "busiest_day": {
     "contributions": 85,
     "date": "2026-06-19"
   },
-  "contributions_last_year": 740,
-  "days_on_github": 465,
+  "contributions_last_year": 786,
+  "days_on_github": 466,
   "last_shipped": {
-    "pushed_at": "2026-12-16T09:00:40Z",
-    "repo": "ai-prompt-war"
+    "pushed_at": "2026-12-16T22:32:11Z",
+    "repo": "vyaparparse"
   },
   "login": "Ritesh-Root",
-  "public_original_repos": 105,
+  "public_original_repos": 106,
   "source": "GitHub GraphQL API via .github/workflows/receipt.yml",
   "top_language": {
     "name": "TypeScript",
-    "share_of_repos_pct": 54
+    "share_of_repos_pct": 53
   },
   "weeks": [
     {
@@ -265,12 +265,12 @@
       "top_public_repo": "aegis-rs"
     },
     {
-      "contributions": 29,
+      "contributions": 57,
       "start": "2026-11-22",
-      "top_public_repo": "stripsafe"
+      "top_public_repo": "vyaparparse"
     },
     {
-      "contributions": 78,
+      "contributions": 91,
       "start": "2026-11-29",
       "top_public_repo": "tells"
     },
@@ -280,9 +280,9 @@
       "top_public_repo": "briefready"
     },
     {
-      "contributions": 1,
+      "contributions": 6,
       "start": "2026-12-13",
-      "top_public_repo": null
+      "top_public_repo": "vyaparparse"
     }
   ]
 }
