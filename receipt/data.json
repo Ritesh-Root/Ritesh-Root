@@ -1,12 +1,12 @@
 {
   "active_days_last_year": 105,
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "busiest_day": {
     "contributions": 85,
     "date": "2026-06-19"
   },
   "contributions_last_year": 789,
-  "days_on_github": 468,
+  "days_on_github": 469,
   "last_shipped": {
     "pushed_at": "2026-12-19T03:46:33Z",
     "repo": "stripsafe"
@@ -19,11 +19,6 @@
     "share_of_repos_pct": 53
   },
   "weeks": [
-    {
-      "contributions": 0,
-      "start": "2025-12-14",
-      "top_public_repo": null
-    },
     {
       "contributions": 0,
       "start": "2025-12-21",
@@ -283,6 +278,11 @@
       "contributions": 10,
       "start": "2026-12-13",
       "top_public_repo": "vyaparparse"
+    },
+    {
+      "contributions": 0,
+      "start": "2026-12-20",
+      "top_public_repo": null
     }
   ]
 }
