@@ -1,12 +1,12 @@
 {
-  "active_days_last_year": 105,
-  "as_of": "2026-12-26",
+  "active_days_last_year": 104,
+  "as_of": "2026-12-27",
   "busiest_day": {
     "contributions": 85,
     "date": "2026-06-19"
   },
-  "contributions_last_year": 789,
-  "days_on_github": 475,
+  "contributions_last_year": 793,
+  "days_on_github": 476,
   "last_shipped": {
     "pushed_at": "2026-12-25T09:00:30Z",
     "repo": "ai-prompt-war"
@@ -19,11 +19,6 @@
     "share_of_repos_pct": 53
   },
   "weeks": [
-    {
-      "contributions": 0,
-      "start": "2025-12-21",
-      "top_public_repo": null
-    },
     {
       "contributions": 0,
       "start": "2025-12-28",
@@ -105,12 +100,12 @@
       "top_public_repo": null
     },
     {
-      "contributions": 1,
+      "contributions": 0,
       "start": "2026-04-19",
       "top_public_repo": null
     },
     {
-      "contributions": 3,
+      "contributions": 2,
       "start": "2026-04-26",
       "top_public_repo": "ritesh-portfolio"
     },
@@ -283,6 +278,11 @@
       "contributions": 2,
       "start": "2026-12-20",
       "top_public_repo": null
+    },
+    {
+      "contributions": 6,
+      "start": "2026-12-27",
+      "top_public_repo": "DockSec"
     }
   ]
 }
