@@ -1,22 +1,22 @@
 {
   "active_days_last_year": 105,
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "busiest_day": {
     "contributions": 85,
     "date": "2026-06-19"
   },
-  "contributions_last_year": 832,
-  "days_on_github": 479,
+  "contributions_last_year": 848,
+  "days_on_github": 480,
   "last_shipped": {
-    "pushed_at": "2026-12-29T09:00:39Z",
-    "repo": "ai-prompt-war"
+    "pushed_at": "2026-12-31T01:27:42Z",
+    "repo": "cve-lite-vscode"
   },
   "login": "Ritesh-Root",
-  "public_original_repos": 109,
+  "public_original_repos": 110,
   "source": "GitHub GraphQL API via .github/workflows/receipt.yml",
   "top_language": {
     "name": "TypeScript",
-    "share_of_repos_pct": 53
+    "share_of_repos_pct": 52
   },
   "weeks": [
     {
@@ -115,7 +115,7 @@
       "top_public_repo": null
     },
     {
-      "contributions": 1,
+      "contributions": 0,
       "start": "2026-05-10",
       "top_public_repo": null
     },
@@ -135,7 +135,7 @@
       "top_public_repo": null
     },
     {
-      "contributions": 7,
+      "contributions": 5,
       "start": "2026-06-07",
       "top_public_repo": "shoe-house"
     },
@@ -280,7 +280,7 @@
       "top_public_repo": null
     },
     {
-      "contributions": 47,
+      "contributions": 66,
       "start": "2026-12-27",
       "top_public_repo": "poisoncheck"
     }
